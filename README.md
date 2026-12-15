@@ -2,6 +2,8 @@
 
 Binge-It-On is a web application designed to help you decide what movie to watch next. It combines live data from the [The Movie Database (TMDB)](https://www.themoviedb.org/) API with a content-based recommendation engine powered by machine learning to suggest movies tailored to your preferences.
 
+**Project page:** [Binge-It-On on samirhusain.info](https://www.samirhusain.info/artifacts/binge-it-on) · **Current version:** [What Do I Watch?](https://www.samirhusain.info/artifacts/whatdoiwatch)
+
 ## Features
 
 *   **Movie Generator**: Filter movies by minimum release year, minimum rating, and genre.
